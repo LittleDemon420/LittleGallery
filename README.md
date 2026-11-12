@@ -44,6 +44,24 @@ Puedes descargar las versiones compiladas directamente desde la pestaña de **[R
 2. Ejecuta el archivo y comienza a explorar tu galería.
 
 ---
+## 📸 Capturas de pantalla
+
+| Vista en Windows |
+
+<img width="1920" height="1080" alt="imagen" src="https://github.com/user-attachments/assets/5bedff59-a2a4-4abe-9666-8767d24c6615" />
+<img width="1920" height="1080" alt="imagen (1)" src="https://github.com/user-attachments/assets/7bf5f74a-8d4a-4b41-b74e-4457161c6dbb" />
+<img width="1920" height="1080" alt="imagen (2)" src="https://github.com/user-attachments/assets/4a40fd8b-be7c-4abc-bf5b-26137800347e" />
+<img width="1920" height="1080" alt="imagen (3)" src="https://github.com/user-attachments/assets/9829a63f-806f-4065-987d-89bc6c007a12" />
+<img width="1920" height="1080" alt="imagen (4)" src="https://github.com/user-attachments/assets/57ffd127-cd9e-43ad-92c5-cd7bb9bee068" />
+<img width="1920" height="1080" alt="imagen (5)" src="https://github.com/user-attachments/assets/d1357c04-1f53-4d5b-8fb4-3c5a7c376484" />
+
+| Vista en Android |
+
+<img width="1200" height="2670" alt="Multimedia (1)" src="https://github.com/user-attachments/assets/33fb28ad-2c9a-4612-b500-1d4b9f" />
+<img width="1200" height="2670" alt="Multimedia" src="https://github.com/user-attachments/assets/22e53674-13d2-44bb-baed-d93697beaeec" />
+1338af" />
+<img width="600" height="2814" alt="Multimedia (2)" src="https://github.com/user-attachments/assets/31e69dd0-8e1e-4e8d-b2af-faea2491c700" />
+---
 
 ## 🤝 Contribuciones
 
