@@ -57,7 +57,7 @@ Puedes descargar las versiones compiladas directamente desde la pestaña de **[R
 
 | Vista en Android |
 
-<img width="1200" height="2670" alt="Multimedia (1)" src="https://github.com/user-attachments/assets/33fb28ad-2c9a-4612-b500-1d4b9f" />
+<img width="1200" height="2670" alt="Multimedia (1)" src="https://github.com/user-attachments/assets/edf777d0-4e6e-4807-8b83-410a00299dc7" />
 <img width="1200" height="2670" alt="Multimedia" src="https://github.com/user-attachments/assets/22e53674-13d2-44bb-baed-d93697beaeec" />
 1338af" />
 <img width="600" height="2814" alt="Multimedia (2)" src="https://github.com/user-attachments/assets/31e69dd0-8e1e-4e8d-b2af-faea2491c700" />
