@@ -6,11 +6,11 @@ Una aplicación de galería de fotos multiplataforma (Android y PC) ligera, ráp
 
 ---
 
-## 🤖 Sobre el Desarrollo (95% Construido con IA)
+## 🤖 Sobre el Desarrollo (90% Construido con IA)
 
 Este proyecto es una muestra del desarrollo asistido por Inteligencia Artificial mediante **Antigravity**:
-* **95% Inteligencia Artificial:** La arquitectura base, la lógica de negocio, el diseño de componentes y la resolución de errores fueron generados y refinados mediante IA.
-* **5% Autoría Humana:** Dirección del proyecto, ingeniería de prompts, pruebas en dispositivos reales, ensamblaje final y toma de decisiones de diseño.
+* **90% Inteligencia Artificial:** La arquitectura base, la lógica de negocio, el diseño de componentes y la resolución de errores fueron generados y refinados mediante IA.
+* **10% Autoría Humana:** Dirección del proyecto, ingeniería de prompts, pruebas en dispositivos reales, ensamblaje final y toma de decisiones de diseño.
 
 ---
 
