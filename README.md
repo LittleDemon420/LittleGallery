@@ -39,7 +39,7 @@ Puedes descargar las versiones compiladas directamente desde la pestaña de **[R
 1. Descarga el archivo `LittleGallery-vX.X.apk` en tu teléfono.
 2. Abre el archivo para instalarlo (habilita *"Instalar aplicaciones de fuentes desconocidas"* si tu sistema lo solicita).
 
-### 💻 PC (Windows / Linux / macOS)
+### 💻 PC (Windows)
 1. Descarga el instalador o ejecutable correspondiente a tu sistema operativo desde la sección de Releases.
 2. Ejecuta el archivo y comienza a explorar tu galería.
 
