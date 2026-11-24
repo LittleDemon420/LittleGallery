@@ -4,8 +4,6 @@
 
 **Una aplicación de galería de fotos multiplataforma (Android y PC) ligera, rápida e inspirada en la experiencia de usuario y limpieza visual de Samsung Gallery.**
 
-[![Descargar Windows Portable v1.15.5](https://img.shields.io/badge/Descargar_Windows_Portable-v1.15.5-0078D4?style=for-the-badge&logo=windows&logoColor=white)](https://www.mediafire.com/file/32a8s63q646pltp/Little-Gallery-Portable-Windows_v1.15.5.zip/file)
-[![Descargar Android APK](https://img.shields.io/badge/Descargar_Android-APK-2E7D32?style=for-the-badge&logo=android&logoColor=white)](https://www.mediafire.com/file/zzjlgrxbhqpre8j/Little.Gallery.apk/file)
 
 ![Flutter](https://img.shields.io/badge/Flutter-Multiplataforma-02569B?style=flat-square&logo=flutter&logoColor=white)
 ![Windows](https://img.shields.io/badge/Windows-Portable-0078D6?style=flat-square&logo=windows&logoColor=white)
