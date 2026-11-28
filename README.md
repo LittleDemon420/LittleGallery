@@ -10,7 +10,11 @@
 ![Android](https://img.shields.io/badge/Android-APK-3DDC84?style=flat-square&logo=android&logoColor=white)
 ![License](https://img.shields.io/badge/Licencia-MIT-green?style=flat-square)
 
-[![Web Oficial - Little Suite](https://img.shields.io/badge/WEB_OFICIAL-LITTLE_SUITE-7C3AED?style=for-the-badge&logo=cloudflare&logoColor=white)](https://square-union-8bc2.littleldemon420.workers.dev/)
+<p align="center">
+  <a href="https://square-union-8bc2.littleldemon420.workers.dev/" target="_blank">
+    <img src="https://raw.githubusercontent.com/LittleDemon420/LittleDemon420/main/assets/little-suite-btn.svg" alt="Visitar Little Suite - Web Oficial" width="460" />
+  </a>
+</p>
 
 </div>
 
